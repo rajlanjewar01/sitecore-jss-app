@@ -61,3 +61,8 @@ placeholders:
               <li>Delete <code>/src/components/*</code></li>
             </ol>
           </div>
+    - componentName: Footer
+      fields:
+        copyright: © 2026 My Company
+        description: |
+          <p>Built with Sitecore JSS</p>
